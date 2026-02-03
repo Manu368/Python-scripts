@@ -1,0 +1,54 @@
+🧮 Program 1: Arithmetic Operations
+✔ Functionality
+
+This program:
+
+Takes two numbers as input from the user
+
+Converts input values into integers
+
+Performs basic arithmetic operations:
+
+Addition
+
+Subtraction
+
+Multiplication
+
+Division
+
+Displays the result of each operation
+
+
+
+
+Enter the first number: 8
+Enter the second number: 2
+
+Addition: 10
+Subtraction: 6
+Multiplication: 16
+Division: 4.0
+
+
+
+
+
+
+
+👋 Program 2: Greeting Program
+✔ Functionality
+
+This program:
+
+Accepts user's first name and last name
+
+Combines both names into a full name
+
+Displays a welcome greeting message
+
+🧾 Example
+Enter your first name: Manu
+Enter your last name: Kumar
+
+Hello, Manu Kumar! Welcome to the Python Program
